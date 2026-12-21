@@ -1,0 +1,122 @@
+{
+  "project_name": "red-stool-cat-house",
+  "description": "1:1 battle-tested Silent DIY blueprint: turning a plain red four-legged plastic stool into a sunlit woven cat house using a heated dinner fork, brown jute twine, manual staple gun, chocolate-brown curtains, and mustard-yellow plush cushion.",
+  "assets": [
+    {
+      "id": "CHAR_01",
+      "output": "assets/CHAR_01.jpg",
+      "aspect_ratio": "16:9",
+      "prompt": "Photorealistic character turnaround reference sheet on a plain neutral light-grey studio background, showing three full-body views side-by-side (front view, left profile view, back view) of the exact same 33-year-old Caucasian man. Short neat dark-brown beard, realistic natural skin texture and arm hair, wearing a plain matte dark-charcoal baseball cap with no logo, a plain fitted olive-grey cotton crewneck short-sleeve t-shirt, straight-fit black jeans, and worn dark-grey sneakers. Relaxed neutral standing posture, natural soft diffused daylight, realistic DSLR reference photography, zero text, zero labels, zero watermarks."
+    },
+    {
+      "id": "PROP_01",
+      "output": "assets/PROP_01.jpg",
+      "aspect_ratio": "16:9",
+      "prompt": "Photorealistic product reference sheet on a plain clean light-grey seamless background, natural soft daylight, real-world smartphone photography look. Left side shows three clean views (front, side, 3/4 perspective) of a shiny bright cherry-red molded plastic four-legged stool (45cm tall, flat square seat with rounded corners, four sturdy slightly tapered legs, large open rounded-rectangle arched windows on all four sides, and flat solid horizontal plastic crossbars/stretchers connecting the legs 10cm above the bottom), completely plain with no holes or fabric yet. Right side neatly displays five realistic household DIY props: one ordinary stainless-steel four-prong dinner fork, a spool of rustic brown jute twine, a matte-black manual staple gun, folded warm chocolate-brown cotton curtain fabric, and a plump mustard-yellow plush oval cat cushion. Subtle real-life surface micro-scratches, zero text, zero labels, zero logos."
+    },
+    {
+      "id": "PET_01",
+      "output": "assets/PET_01.jpg",
+      "aspect_ratio": "16:9",
+      "prompt": "Photorealistic pet character reference sheet on a plain neutral light-grey background, natural window light, real candid photograph. Two views side-by-side of the exact same fluffy short-haired ginger orange tabby cat with warm amber eyes, white chin, and distinct dark orange mackerel stripes: left view walking casually in side profile, right view sitting comfortably in a neat loaf posture with front paws tucked under looking calmly straight at the camera. Authentic fur texture, zero text, zero watermarks."
+    },
+    {
+      "id": "SCENE_01",
+      "output": "assets/SCENE_01.jpg",
+      "aspect_ratio": "9:16",
+      "prompt": "Photorealistic candid smartphone photograph, 9:16 vertical, empty modern bright home kitchen with NO people and NO stools. Foreground features a clean light natural oak wood kitchen island countertop; background shows matte white shaker kitchen cabinets, subtle grey-veined white marble backsplash, stainless sink, and a sunlit window on the left with a small green potted houseplant on the sill. Soft natural morning sunlight streaming from the left window, authentic real-life home lighting and subtle phone camera grain, zero text, zero watermarks."
+    },
+    {
+      "id": "SCENE_02",
+      "output": "assets/SCENE_02.jpg",
+      "aspect_ratio": "9:16",
+      "prompt": "Photorealistic candid smartphone photograph, 9:16 vertical, quiet sunlit living room corner with NO people, NO pets, and NO furniture. Clean horizontal white-painted shiplap wood wall in the background, warm light natural oak plank hardwood floor in the foreground, dramatic diagonal golden-hour afternoon sunlight and soft window-frame shadows falling across the wall and floor from the upper right. Realistic smartphone exposure and subtle film grain, zero text, zero watermarks."
+    }
+  ],
+  "grids": [
+    {
+      "id": "GRID_A",
+      "output": "grids/GRID_A.jpg",
+      "aspect_ratio": "9:16",
+      "references": ["CHAR_01", "PROP_01", "SCENE_01"],
+      "prompt": "Strict 2x2 four-panel vertical storyboard grid (9:16 total aspect ratio, thin hairline black dividers, NO text, NO numbers, NO watermarks). Exact same bearded man in charcoal cap and olive-grey t-shirt from character turnaround, exact same shiny bright cherry-red four-legged plastic stool and stainless-steel four-prong dinner fork from prop sheet, exact same bright white modern kitchen and oak island from kitchen scene, candid iPhone real-life photography look:\n- Top-left panel: Medium shot in bright kitchen; bearded man stands behind the light oak wooden island table, setting the plain shiny red four-legged plastic stool cleanly upright on all four legs onto the tabletop (no holes yet).\n- Top-right panel: Tight macro three-quarter side shot looking diagonally along the long wide VERTICAL side face of the red plastic stool's lower horizontal crossbar (the red crossbar runs diagonally across the frame from left-foreground toward right-background, oak tabletop below, bright kitchen window softly behind). A human hand in the BOTTOM-LEFT FOREGROUND holds a heated stainless-steel four-prong dinner fork pointing AWAY FROM THE CAMERA (perpendicular to the red crossbar face — NEVER lying sideways/parallel along the bar!). The four metal fork tips stab straight INTO the DEAD CENTER HEIGHT of the vertical red plastic crossbar face at the left end (halfway between top and bottom edges, ZERO holes on the top rim), melting 4 neat round holes side-by-side in a horizontal row with thin wisps of white smoke rising right from the puncture points.\n- Bottom-left panel: Exact same diagonal three-quarter macro shot; the hand in bottom-left foreground pushes the heated fork straight INTO the middle section of the vertical red crossbar face (perpendicular to the wall, handle pointing toward viewer's bottom-left), with 6-8 neat evenly-spaced round melted holes already cleanly punched in a single horizontal line along the dead center height of the vertical face to the left, thin white smoke curling up.\n- Bottom-right panel: Exact same diagonal three-quarter macro shot; a clean straight horizontal row of 12-14 tiny round melted holes runs evenly along the DEAD CENTER HEIGHT of the red crossbar's vertical side face (ZERO holes on the top edge!), with the hand from lower-foreground pushing the fork straight perpendicularly into the rightmost section of the vertical face and a wisp of white smoke rising."
+    },
+    {
+      "id": "GRID_B",
+      "output": "grids/GRID_B.jpg",
+      "aspect_ratio": "9:16",
+      "references": ["CHAR_01", "PROP_01", "SCENE_01"],
+      "prompt": "Strict 2x2 four-panel vertical storyboard grid (9:16 total aspect ratio, thin hairline black dividers, NO text, NO numbers, NO watermarks). Exact same bearded man in charcoal cap and olive-grey t-shirt from character turnaround, exact same shiny bright cherry-red four-legged plastic stool standing 100% UPRIGHT on all four legs with full flat red top seat intact in EVERY panel (NEVER upside down, NEVER missing its top), exact same brown jute twine, matte-black manual staple gun, and warm chocolate-brown cotton curtain fabric from prop sheet, exact same bright white kitchen and oak island from kitchen scene, candid iPhone photography look:\n- Top-left panel: Front eye-level medium close-up of the upright red plastic stool on the oak kitchen table. A neat straight horizontal row of 12 evenly spaced small round melted holes runs cleanly along the DEAD CENTER HEIGHT of the front horizontal red crossbar's vertical face. The man's two hands reach in to thread ONLY the first 2 strands of brown jute twine through two of those center holes across the mostly EMPTY lower interior gap (weaving is just starting, NOT finished yet).\n- Top-right panel: Exact same upright front camera angle; full red seat top intact, 12 evenly spaced melted round holes clearly visible along the vertical center of the front crossbar with brown jute twine laced cleanly in-and-out through the left half of those holes, forming half of a taut criss-cross jute rope hammock grid inside while both realistic hands actively pull a fresh twine strand tightly through the next center hole to continue weaving.\n- Bottom-left panel: Medium front shot of the bearded man standing behind the 100% upright red plastic stool (completed neat criss-cross brown jute twine hammock grid clearly visible inside at the bottom, with clean short twine stitches passing through the full row of 12 center holes across the vertical face of the front red crossbar). Warm chocolate-brown cotton curtain fabric is positioned INSIDE the red stool's arched front opening; the man reaches his right hand holding the matte-black manual staple gun INSIDE the stool's hollow interior right beneath the inner top arch rim (clearly visible through the front window — NEVER resting on the outside top seat!), stapling the brown curtain to the inside top ceiling edge while his left hand steadies the stool top.\n- Bottom-right panel: Exact same upright medium front shot; the two warm chocolate-brown cotton curtain panels now hang smoothly and neatly completely INSIDE the red stool's rounded-rectangle arched opening (cleanly framed on top and both sides by the shiny red plastic arch, never draped over the outside top), with the neat horizontal row of jute twine stitches through the 12 center crossbar holes clearly visible along the lower red bar below, and the bearded man standing behind gently resting his hands on top of the red stool."
+    },
+    {
+      "id": "GRID_C",
+      "output": "grids/GRID_C.jpg",
+      "aspect_ratio": "9:16",
+      "references": ["CHAR_01", "PROP_01", "PET_01", "SCENE_01", "SCENE_02"],
+      "prompt": "Strict 2x2 four-panel vertical storyboard grid (9:16 total aspect ratio, thin hairline black dividers, NO text, NO numbers, NO watermarks). Exact same bearded man from the character sheet, exact same modified red plastic stool cat house (melted crossbar holes, woven brown jute mesh base, warm chocolate-brown curtains tied back to left and right legs with rustic twine bows, plump mustard-yellow plush cushion inside) from the prop sheet, exact same ginger tabby cat from the cat sheet, exact same modern kitchen and sunlit white shiplap hardwood room from the scene references:\n- Top-left panel: Medium shot in the bright white kitchen at the oak table; the red stool's two chocolate-brown curtain panels are neatly pulled open to left and right and tied back with rustic jute twine bows on both legs (strictly inside/along the red arch, never draped over the top), exposing the plump mustard-yellow plush cat cushion resting on the woven mesh inside; bearded man rests both hands proudly on top of the finished cat house.\n- Top-right panel: Wide shot in the sunlit white horizontal shiplap room with diagonal golden afternoon sunlight on oak floorboards; bearded man walks in from the right bending down to set the finished red stool cat house onto the hardwood floor.\n- Bottom-left panel: Locked tripod shot in the sunlit white shiplap room; the finished red stool cat house sits squarely in the warm sunbeam on the oak floor (man has exited frame), while the ginger tabby cat walks in from the right edge sniffing the tied-back brown curtain entrance.\n- Bottom-right panel: Exact same locked tripod camera in the sunlit white shiplap room; the ginger tabby cat is sitting comfortably in a neat loaf posture on the mustard-yellow plush cushion inside the red stool cat house between the tied-back brown curtains, looking calmly straight into the camera in golden afternoon sunlight."
+    }
+  ],
+  "videos": [
+    {
+      "id": "CLIP_01",
+      "output": "clips/CLIP_01_fork.mp4",
+      "duration_sec": 8,
+      "aspect_ratio": "9:16",
+      "resolution": "1080p",
+      "references": ["CHAR_01", "PROP_01", "SCENE_01", "GRID_A"],
+      "prompt": "Ultra-realistic candid iPhone 15 Pro DIY crafting video, 9:16 vertical, exact bearded man in charcoal cap and olive-grey t-shirt, exact shiny bright red four-legged plastic stool and heated stainless-steel four-prong dinner fork, exact bright white modern kitchen and oak island. Natural morning window daylight, realistic hand physics, crisp snappy jump-cut, NO background music, NO talking, NO voiceover, pure raw real-world ASMR crafting sounds only.\n\n- 0:00-0:01.5: Medium tripod shot in bright kitchen. Bearded man stands behind the oak island table and sets the plain shiny bright red four-legged plastic stool cleanly upright on all four legs onto the wooden tabletop. Sound: solid hollow plastic thud onto wood.\n- 0:01.5-0:08.0: HARD CUT to tight diagonal three-quarter macro close-up looking along the wide vertical side face of the red stool's lower horizontal crossbar (matching panels 2-4 of the attached storyboard grid). A realistic human hand in the bottom-left foreground holds the heated stainless-steel four-prong dinner fork pointing perpendicularly away from camera straight INTO the DEAD CENTER HEIGHT of the vertical red plastic crossbar face (NEVER resting on top, NEVER scraping from above, ZERO holes on the top rim). Moving steadily from left to right in 4 crisp rhythmic presses, the four side-by-side hot metal tines stab straight horizontally into the vertical red plastic wall, melting 4 neat round holes per press until a straight horizontal row of 16 round holes runs along the dead center of the vertical crossbar face, with realistic thin wisps of white smoke curling up after each press. Sound: four loud crisp sizzling plastic-melting hisses tightly synced to each fork press."
+    },
+    {
+      "id": "CLIP_02",
+      "output": "clips/CLIP_02_weave_staple.mp4",
+      "duration_sec": 8,
+      "aspect_ratio": "9:16",
+      "resolution": "1080p",
+      "references": ["CHAR_01", "PROP_01", "SCENE_01", "GRID_B"],
+      "prompt": "Ultra-realistic candid iPhone 15 Pro DIY crafting video, 9:16 vertical, exact bearded man in charcoal cap and olive-grey t-shirt, exact bright red four-legged plastic stool standing 100% UPRIGHT on all four legs with its full flat red top seat intact throughout the entire video (NEVER upside down, NEVER missing its top), exact brown jute twine, matte-black manual staple gun, and warm chocolate-brown cotton curtain fabric, exact bright white modern kitchen and oak island. Natural daylight, realistic hand physics, NO background music, NO talking, NO voiceover, pure raw real-world ASMR crafting sounds only.\n\n- 0:00-0:04.5: Front-angle medium close-up of the 100% upright red plastic stool on the oak kitchen table, with a neat straight row of 12 melted round holes running through the vertical center of both front and back lower crossbars. Starting from a mostly empty lower interior with only the first 2 brown jute twine strands, the man's two hands briskly thread and pull taut brown jute twine in and out through the center crossbar holes, visibly weaving a neat criss-cross rope mesh hammock across the lower interior from sparse to complete. Sound: rhythmic crisp dry twine rubbing and pulling tightly through plastic holes.\n- 0:04.5-0:08.0: HARD CUT to medium front shot behind the exact same 100% upright red plastic stool (completed criss-cross brown jute twine grid clearly visible at the bottom with neat stitches through the front crossbar holes). Warm chocolate-brown cotton curtain fabric is positioned completely INSIDE the red stool's arched opening. The man steadies the top of the stool with his left hand while his right hand holding the matte-black manual staple gun reaches INSIDE the stool's hollow upper arch beneath the inner top rim (NEVER resting on the outside top seat!), firing 4 crisp staples to secure the brown curtain along the inside top ceiling, finishing with the two chocolate-brown curtain panels hanging smoothly completely inside the shiny red arched frame. Sound: four crisp sharp metallic manual staple gun clicks and soft cotton fabric rustle."
+    },
+    {
+      "id": "CLIP_03",
+      "output": "clips/CLIP_03_tie_cushion.mp4",
+      "duration_sec": 8,
+      "aspect_ratio": "9:16",
+      "resolution": "1080p",
+      "references": ["CHAR_01", "PROP_01", "GRID_B", "GRID_C"],
+      "prompt": "Ultra-realistic candid iPhone 15 Pro DIY crafting video, 9:16 vertical, exact bearded man in charcoal cap and olive-grey t-shirt, exact bright cherry-red four-legged plastic stool standing 100% UPRIGHT on all four legs on the light oak kitchen island (full flat red top seat and full rounded-rectangle red front arch intact throughout — curtains stay strictly INSIDE the red arched opening, NEVER draped over the outside top!), exact chocolate-brown cotton curtains, rustic brown jute twine, and plump mustard-yellow plush oval cat cushion. Natural morning kitchen daylight, realistic hand physics, NO background music, NO talking, NO voiceover, pure raw real-world ASMR crafting sounds only.\n\n- 0:00-0:04.2: Medium front shot in the bright white kitchen at the oak table (starting from the closed hanging brown curtains inside the upright red stool arch). Bearded man stands behind and reaches gently around the front opening with both hands, parting the two hanging chocolate-brown cotton curtain panels neatly outward to left and right, gathering each side cleanly against the left and right red stool legs and tying a rustic brown jute twine ribbon around each gathered curtain to hold them open like neat mini curtains, clearly revealing the woven brown jute twine mesh bed inside. Sound: soft natural cotton fabric rustling and gentle dry twine pulling.\n- 0:04.2-0:08.0: HARD CUT to exact same upright front kitchen framing. Both chocolate-brown curtain panels are cleanly tied back to the left and right red stool legs with neat rustic twine bows; the bearded man smoothly slides the plump mustard-yellow plush oval cat cushion through the open curtained entrance onto the woven jute mesh bed inside, pats the cushion snugly into place, and rests both hands proudly on the shiny flat red top of the finished cat house. Sound: soft plush fabric rustling, gentle cushion patting onto the taut rope mesh, and two light satisfied plastic pats on top of the stool."
+    },
+    {
+      "id": "CLIP_04",
+      "output": "clips/CLIP_04_sunlit_cat.mp4",
+      "duration_sec": 8,
+      "aspect_ratio": "9:16",
+      "resolution": "1080p",
+      "references": ["CHAR_01", "PET_01", "SCENE_02", "GRID_C"],
+      "prompt": "Ultra-realistic candid iPhone 15 Pro home video, 9:16 vertical, exact bearded man in charcoal cap and olive-grey t-shirt, exact finished red plastic stool cat house (melted holes along lower bar, woven jute mesh, chocolate-brown curtains tied back to both legs with rustic twine bows, plump mustard-yellow plush cushion inside), exact fluffy ginger orange tabby cat, exact sunlit room with horizontal white shiplap wood wall, light oak floorboards, and warm diagonal golden-hour window sunlight. NO background music, NO talking, NO voiceover, pure raw real-world ASMR room sounds only.\n\n- 0:00-0:02.5: Locked tripod wide-medium shot. Bearded man walks in from the right carrying the finished red plastic stool cat house, bends down to set it squarely in the warm sunlit patch on the oak floor, stands up and walks cleanly out of frame to the left. Sound: quiet sneakers stepping on hardwood floor, solid hollow plastic thud as the stool lands, soft footsteps fading away.\n- 0:02.5-0:08.0: Camera stays completely locked on the sunlit red stool cat house. The fluffy ginger tabby cat strolls naturally in from the right, pauses briefly to sniff the tied-back brown curtain, lets out one soft gentle meow, steps inside onto the mustard-yellow plush cushion, turns around naturally, and settles into a cozy loaf posture looking calmly straight into the camera. Sound: one clear soft natural cat meow, light paws rustling on the plush cushion, ending with warm peaceful rhythmic cat purring."
+    }
+  ],
+  "assembly": {
+    "cuts": [
+      {
+        "video_id": "CLIP_01",
+        "ranges": [[0.0, 1.458], [3.375, 7.75]],
+        "note": "Snips out a 1.9s micro-glitch using exact scdet scene cuts"
+      },
+      {
+        "video_id": "CLIP_02",
+        "start": 0.0,
+        "end": 7.65
+      },
+      {
+        "video_id": "CLIP_03",
+        "start": 0.5,
+        "end": 6.85,
+        "note": "Trims final 1.15s subtle zoom-out"
+      },
+      {
+        "video_id": "CLIP_04",
+        "start": 0.0,
+        "end": 8.0
+      }
+    ]
+  }
+}

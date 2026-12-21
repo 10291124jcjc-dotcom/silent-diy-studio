@@ -1,0 +1,70 @@
+{
+  "note": "5 ready-to-shoot Silent DIY viral upcycling blueprints. Reuse the same CHAR_01, SCENE_01, SCENE_02 across all episodes and only swap PROP_01 (+ PET_01 if pet payoff) to publish daily like Silent Builder!",
+  "blueprints": [
+    {
+      "slug": "blue-bucket-winter-cat-shelter",
+      "title_cn": "蓝色大塑料桶 → 极简保暖流浪猫窝",
+      "title_en": "DIY Warm Cat Shelter From a Plastic Bucket",
+      "raw_item": "20L heavy-duty blue plastic utility bucket",
+      "folk_tools": ["heated utility knife cutting an arched doorway with smoke", "split rubber hose edge trim", "hot glue gun + silver foil insulation mat", "chunky knit cream fleece blanket"],
+      "clips_4x8s": [
+        "CLIP_01 (8s): Set blue bucket sideways on workbench -> 45-deg macro heated utility knife slicing clean arched entry door through bucket side with thin smoke + crisp slicing sizzle",
+        "CLIP_02 (8s): Press split rubber edging around cut arch to protect paws -> reach INSIDE bucket with hot glue gun lining curved interior with foil thermal pad",
+        "CLIP_03 (8s): Tuck chunky cream fleece blanket smoothly inside -> wrap rustic jute rope band around outside waist for aesthetic upgrade",
+        "CLIP_04 (8s): Set finished shelter on snowy/rainy wooden porch under warm porch light and exit -> two fluffy stray kittens trot in, soft meow, curl up together purring"
+      ]
+    },
+    {
+      "slug": "old-tire-rope-led-coffee-table",
+      "title_cn": "废弃旧轮胎 → 粗麻绳暖光悬浮茶几",
+      "title_en": "Old Car Tire to Cozy Rope LED Coffee Table",
+      "raw_item": "dusty worn black rubber car tire",
+      "folk_tools": ["stiff scrub brush + soapy sponge", "cordless drill + circular birch plywood discs", "hot glue gun + thick 12mm braided sisal rope", "warm white battery LED strip + tempered round glass top"],
+      "clips_4x8s": [
+        "CLIP_01 (8s): Drop worn black tire onto garage wood table -> crisp soapy brush scrub rinsing clean + drill screwing round birch plywood top lid",
+        "CLIP_02 (8s): Spiral-gluing thick natural sisal rope tightly row-by-row around tire sidewall from bottom up (zero pre-wrapped jump!) + rhythmic rope-pull ASMR",
+        "CLIP_03 (8s): Peel-and-stick warm LED strip around recessed inner rim -> lower clear round glass tabletop gently onto rope cushion with crisp glass click",
+        "CLIP_04 (8s): Carry table into dimly lit minimalist living room -> flip hidden LED switch (warm amber glow floods oak floor!) -> place ceramic coffee mug and small potted monstera on top"
+      ]
+    },
+    {
+      "slug": "plastic-bottles-concrete-garden-table",
+      "title_cn": "废矿泉水瓶 + 水泥 → 罗马柱风花园圆桌",
+      "title_en": "Plastic Bottles + Concrete = Garden Side Table",
+      "raw_item": "6 clear 2L plastic soda bottles taped in a ring + orange bucket of wet grey concrete",
+      "folk_tools": ["clear packing tape", "metal trowel + wet concrete", "utility knife peeling plastic bottle mold", "fine sandpaper + matte terracotta spray finish"],
+      "clips_4x8s": [
+        "CLIP_01 (8s): Stand 6 clear soda bottles in a tight fluted circle bound with tape -> pour smooth wet grey concrete from orange bucket filling the fluted mold + rich concrete pour ASMR",
+        "CLIP_02 (8s): Screed flat concrete round tabletop in shallow cardboard hoop -> HARD CUT to cured solid concrete: utility knife slicing and peeling clear plastic bottles cleanly away revealing crisp fluted stone ribs",
+        "CLIP_03 (8s): Light sanding of concrete edges (soft gritty scrape) -> seat heavy round concrete slab squarely onto fluted pedestal",
+        "CLIP_04 (8s): Set fluted concrete table onto sunlit green backyard patio -> arrange iced latte and fresh white flowers in ceramic vase as golden sunlight hits the fluted ribs"
+      ]
+    },
+    {
+      "slug": "laundry-basket-double-cat-bunk",
+      "title_cn": "塑料脏衣篮 → 双层复古藤编风猫别墅",
+      "title_en": "DIY Double-Decker Cat House From a Laundry Basket",
+      "raw_item": "plain beige tall rectangular ventilated plastic laundry basket",
+      "folk_tools": ["heated metal box cutter slicing arched lower window", "woven bamboo mat wrap + zip ties", "two oval sage-green plush cushions", "hanging wooden ball cat toy"],
+      "clips_4x8s": [
+        "CLIP_01 (8s): Set tall plastic laundry basket on oak island -> 45-deg macro heated blade carving arched lower cat doorway cleanly with thin smoke + crisp sizzle",
+        "CLIP_02 (8s): Wrap woven rattan/bamboo sheet snugly around upright basket exterior -> thread and snip tiny flush zip ties cleanly (crisp plastic zip + snip clicks)",
+        "CLIP_03 (8s): Slide plush sage-green cushion inside lower cave + place matching top cushion on sturdy basket lid + clip tiny wooden pom-pom toy under top arch",
+        "CLIP_04 (8s): Place double-decker cat house beside sunlit window -> orange tabby cat enters lower cave while calico kitten hops onto upper cushion, both purring peacefully at camera"
+      ]
+    },
+    {
+      "slug": "wood-pallets-balcony-lounge-bench",
+      "title_cn": "废弃物流木托盘 → 阳光阳台收纳卡座",
+      "title_en": "Free Wood Pallets to Cozy Sunlit Balcony Bench",
+      "raw_item": "two rough weathered shipping wood pallets",
+      "folk_tools": ["electric orbital sander (wood dust + crisp sanding hum)", "wide brush + warm honey wood stain", "cordless drill + brass screws", "thick cream linen bench cushion + woven throw pillows"],
+      "clips_4x8s": [
+        "CLIP_01 (8s): Drop two rough wooden pallets onto sunlit patio -> close-up orbital sander smoothing rough grey slats into warm pale wood grain + rhythmic sanding ASMR",
+        "CLIP_02 (8s): Stack and align upright pallets -> drive screws cleanly with cordless drill (crisp whir-clack) -> broad brush gliding rich honey wood stain across raw timber",
+        "CLIP_03 (8s): Place thick tailored cream linen seat cushion + backrest cushion squarely onto stained pallet frame + fluff two textured terracotta throw pillows",
+        "CLIP_04 (8s): Locked golden-hour balcony wide shot -> golden retriever hops up gently onto the linen bench, circles once, rests chin on pillow looking calmly at camera with soft contented sigh"
+      ]
+    }
+  ]
+}
